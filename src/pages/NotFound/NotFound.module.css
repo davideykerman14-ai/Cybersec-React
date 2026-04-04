@@ -1,0 +1,89 @@
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 64px);
+  padding: 2rem;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+  max-width: 500px;
+  animation: fadeInUp 0.5s ease both;
+}
+
+.errorCode {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 20vw, 9rem);
+  font-weight: 900;
+  color: var(--accent-red);
+  text-shadow: var(--glow-red);
+  letter-spacing: 0.1em;
+  line-height: 1;
+  min-width: 3ch;
+  text-align: center;
+}
+
+.line {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-red), transparent);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.2em;
+}
+
+.message {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.terminal {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.75rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  width: 100%;
+}
+
+.prompt {
+  color: var(--accent-red);
+}
+
+.cmd {
+  color: var(--text-primary);
+}
+
+.status {
+  color: var(--accent-red);
+}
+
+.homeBtn {
+  display: inline-block;
+  padding: 0.65rem 1.5rem;
+  border: 1px solid var(--accent-green);
+  color: var(--accent-green);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  border-radius: 2px;
+  transition: all 0.2s;
+  margin-top: 0.5rem;
+}
+
+.homeBtn:hover {
+  background: rgba(0, 255, 136, 0.08);
+  box-shadow: var(--glow-green);
+}

@@ -1,0 +1,62 @@
+.terminal {
+  background: #020c06;
+  border: 1px solid var(--accent-green);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: var(--glow-green);
+  font-family: var(--font-mono);
+}
+
+.terminalBar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  background: #0a1a0f;
+  border-bottom: 1px solid var(--border);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.terminalTitle {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  margin-left: auto;
+  letter-spacing: 0.05em;
+}
+
+.terminalBody {
+  padding: 1rem 1.25rem;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.prompt {
+  color: var(--accent-green);
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.text {
+  color: #a5d6a7;
+}
+
+.cursor {
+  color: var(--accent-green);
+  animation: blink 0.8s infinite;
+  font-size: 0.9rem;
+}
